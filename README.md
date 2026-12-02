@@ -31,4 +31,4 @@ python -m http.server 8000
 
 ## Deploying
 
-Pushing to `main` triggers `.github/workflows/deploy.yml`, which publishes the repository root to GitHub Pages. Nothing else to run.
+GitHub Pages is set to **Deploy from a branch → `main` / root**, so pushing to `main` publishes the site automatically — no workflow, no build step. `.nojekyll` stops Pages from running the files through Jekyll.
